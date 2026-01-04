@@ -1,0 +1,105 @@
+<!-- About Page -->
+<!doctype html>
+<html lang="en">
+<head>
+    <title>Michigan Region BBYO — Summer</title>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="See what summer looks like through BBYO Michigan Region.">
+    <!-- Hides website from search engines -->
+    <meta name="robots" content="nofollow, noindex">
+
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="./assets/favicon-16x16.png">
+    <link rel="apple-touch-icon" type="image/png" sizes="180x180" href="apple-touch-icon.png">
+
+    <!-- Preload all icons-->
+    <link rel="preload" as="image" href="./assets/icon.svg">
+    <link rel="preload" as="image" href="./assets/social-media/instagram.svg">
+    <link rel="preload" as="image" href="./assets/social-media/facebook.svg">
+    <link rel="preload" as="image" href="./assets/social-media/tiktok.svg">
+
+    <!-- Font stuff -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div id="container-nav">
+            <a href="main.html" aria-label="Michigan Region BBYO Home"><img src="./assets/icon.svg" alt="Michigan Region BBYO" class="brand-logo"></a>
+            <nav>
+                <a href="events.html">Events</a>
+                <a href="lead.html">Lead</a>
+                <a href="resources.html">Resources</a>
+                <a href="summer.html" class="active">Summer</a>
+                <a href="shuk.html">Shuk</a>
+                <a href="about.html">About</a>
+            </nav>
+            <div id="social-media">
+                <a href="https://bbyo.org/become-a-member" target="_blank" id="join-btn">Join</a>
+                <a href="https://www.instagram.com/bbyomichiganregion/" target="_blank" aria-label="Instagram"><img src="./assets/social-media/instagram.svg" alt="Michigan Region Instagram" class="socials"></a>
+                <a href="https://www.facebook.com/BBYOMichiganRegion/" target="_blank" aria-label="Facebook"><img src="./assets/social-media/facebook.svg" alt="Michigan Region Facebook" class="socials"></a>
+                <a href="https://www.tiktok.com/@bbyomichigan" target="_blank" aria-label="TikTok"><img src="./assets/social-media/tiktok.svg" alt="Michigan Region TikTok" class="socials"></a>
+            </div>
+        </div>
+    </header>
+
+    <main id="page">
+        <h1 class="page-subtitle">Summer with Michigan Region</h1>
+        <p class="page-description">Unforgettable adventures, lifelong friendships, and endless memories await!</p>
+        
+        <section id="carousel-row">
+            <section class="summer-learn-more">
+                <a href="https://bbyosummer.org/" target="_blank" class="learn-more-btn">
+                    <h3>Learn More About BBYO Summer</h3>
+                    <p>Explore all summer programs and experiences!</p>
+                </a>
+            </section>
+            <section class="carousel summer-carousel" aria-label="Summer Photos from Michigan Region">
+                <div class="slides">
+                    <img src="./assets/summer-carousel/summer_photo1.jpg" class="slide active">
+                    <img src="./assets/summer-carousel/summer_photo2.png" class="slide">
+                    <img src="./assets/summer-carousel/summer_photo3.png" class="slide">
+                </div>
+
+                <div class="dots" aria-label="Photo carousel navigation">
+                    <button class="dot active" type="button" aria-label="Go to slide 1"></button>
+                    <button class="dot" type="button" aria-label="Go to slide 2"></button>
+                    <button class="dot" type="button" aria-label="Go to slide 3"></button>
+                </div>
+            </section>
+
+            <section class="quote-carousel summer-quote-carousel" aria-label="Summer Quotes from Michigan Region">
+                <div class="quote-slides">
+
+                    <article class="quote-slide active">
+                        <p class="quote-text">"I would 10000% recommend ILTC to any teen in BBYO, no matter their involvement level. I'm grateful I decided to attend ILTC and truly believe the experience allowed me to be where and who I am today!"</p>
+                        <p class="quote-meta">— Abbie Gelfand, '24</p>
+                    </article>
+
+                    <article class="quote-slide">
+                        <p class="quote-text">"I made friends from alll over the world"</p>
+                        <p class="quote-meta">— Aidan Horowitz, '27</p>
+                    </article>
+
+                    <article class="quote-slide">
+                        <p class="quote-text">"So sad I'm a senior so can't do bbyo summer again :C"</p>
+                        <p class="quote-meta">— Eli Kellert, '26</p>
+                    </article>
+
+                </div>
+
+                <div class="quote-dots" aria-label="Quote carousel navigation">
+                    <button class="quote-dot active" type="button" aria-label="Go to slide 1"></button>
+                    <button class="quote-dot" type="button" aria-label="Go to slide 2"></button>
+                    <button class="quote-dot" type="button" aria-label="Go to slide 3"></button>
+                </div>
+            </section>
+        </section>
+    </main>
+<script src="script.js"></script>
+</body>
+</html>

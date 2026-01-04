@@ -1,0 +1,130 @@
+<!-- Events Page -->
+<!doctype html>
+<html lang="en">
+<head>
+
+    <title>Michigan Region BBYO — Events</title>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Calendar of all events located in Michigan Region.">
+    <!-- Hides website from search engines -->
+    <meta name="robots" content="nofollow, noindex">
+    
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="./assets/favicon-16x16.png">
+    <link rel="apple-touch-icon" type="image/png" sizes="180x180" href="apple-touch-icon.png">
+
+    <!-- Preload all icons-->
+    <link rel="preload" as="image" href="./assets/icon.svg">
+    <link rel="preload" as="image" href="./assets/social-media/instagram.svg">
+    <link rel="preload" as="image" href="./assets/social-media/facebook.svg">
+    <link rel="preload" as="image" href="./assets/social-media/tiktok.svg">
+
+</head>
+<body>
+    <header>
+        <div id="container-nav">
+            <a href="main.html" aria-label="Michigan Region BBYO Home"><img src="./assets/icon.svg" alt="Michigan Region BBYO" class="brand-logo"></a>
+            <nav>
+                <a href="events.html" class="active">Events</a>
+                <a href="lead.html">Lead</a>
+                <a href="resources.html">Resources</a>
+                <a href="summer.html">Summer</a>
+                <a href="shuk.html">Shuk</a>
+                <a href="about.html">About</a>
+            </nav>
+            <div id="social-media">
+                <a href="https://bbyo.org/become-a-member" target="_blank" id="join-btn">Join</a>
+                <a href="https://www.instagram.com/bbyomichiganregion/" target="_blank" aria-label="Instagram"><img src="./assets/social-media/instagram.svg" alt="Michigan Region Instagram" class="socials"></a>
+                <a href="https://www.facebook.com/BBYOMichiganRegion/" target="_blank" aria-label="Facebook"><img src="./assets/social-media/facebook.svg" alt="Michigan Region Facebook" class="socials"></a>
+                <a href="https://www.tiktok.com/@bbyomichigan" target="_blank" aria-label="TikTok"><img src="./assets/social-media/tiktok.svg" alt="Michigan Region TikTok" class="socials"></a>
+            </div>
+        </div>
+    </header>
+
+    <main id="page">
+
+        <h1 class="page-subtitle">Get Involved</h1>
+        <p class="page-description">See what the chapters in Michigan Region are up to!</p>
+        
+
+        <div id="calendar-container">
+        <!-- Event card (for calendar)-->
+        <div id="event-card" class="hidden">
+            <h2 id="event-card-date"></h2>
+            <div id="event-card-content"></div>
+        </div>
+
+        <!-- Calendar-->
+        <section id="calendar">
+            <div id="header">
+                <button id="prev-month">&larr;</button>
+                <div class="month-year" id="month-year"></div>
+                <button id="next-month">&rarr;</button>
+            </div>
+            <div class="weekdays">
+                <div class="weekday">Sun</div>
+                <div class="weekday">Mon</div>
+                <div class="weekday">Tue</div>
+                <div class="weekday">Wed</div>
+                <div class="weekday">Thu</div>
+                <div class="weekday">Fri</div>
+                <div class="weekday">Sat</div>
+            </div>
+            <div class="dates" id="dates"></div>
+        </section>
+        
+        <!-- Filter (for calendar)-->
+        <div id="filter-card">
+            <h3>Filter Events</h3>
+            <div class="filter-content">
+                <div class="filter-section">
+                    <h4>Event Type</h4>
+                    <label><input type="checkbox" class="filter-type" value="chapter" checked> Chapter</label>
+                    <label><input type="checkbox" class="filter-type" value="regional" checked> Regional</label>
+                </div>
+                
+                <div class="filter-section">
+                    <label class="filter-parent">
+                        <input type="checkbox" class="filter-division" value="aza" checked> AZA
+                    </label>
+                    <div class="filter-children">
+                        <label><input type="checkbox" class="filter-chapter" data-division="aza" value="max-fisher" checked> Max Fisher #337</label>
+                        <label><input type="checkbox" class="filter-chapter" data-division="aza" value="hank-greenberg" checked> Hank Greenberg #151</label>
+                        <label><input type="checkbox" class="filter-chapter" data-division="aza" value="al-jolson" checked> Al Jolson #317</label>
+                        <label><input type="checkbox" class="filter-chapter" data-division="aza" value="tzavah" checked> Tzavah #309</label>
+                    </div>
+                </div>
+
+                <div class="filter-section">
+                    <label class="filter-parent">
+                        <input type="checkbox" class="filter-division" value="bbg" checked> BBG
+                    </label>
+                    <div class="filter-children">
+                        <label><input type="checkbox" class="filter-chapter" data-division="bbg" value="emunah" checked> Emunah #156</label>
+                        <label><input type="checkbox" class="filter-chapter" data-division="bbg" value="ahavah" checked> Ahavah #293</label>
+                        <label><input type="checkbox" class="filter-chapter" data-division="bbg" value="dora-savage" checked> Dora Savage #308</label>
+                        <label><input type="checkbox" class="filter-chapter" data-division="bbg" value="aliyah" checked> Aliyah #1208</label>
+                        <label><input type="checkbox" class="filter-chapter" data-division="bbg" value="zachal" checked> Zachal #70</label>
+                    </div>
+                </div>
+
+                <div class="filter-section">
+                    <label class="filter-parent">
+                        <input type="checkbox" class="filter-division" value="bbyo" checked> BBYO
+                    </label>
+                    <div class="filter-children">
+                        <label><input type="checkbox" class="filter-chapter" data-division="bbyo" value="hatmadah" checked> Hatmadah #126</label>
+                        <label><input type="checkbox" class="filter-chapter" data-division="bbyo" value="yfti" checked> YFTI</label>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </main>
+<script src="script.js"></script>
+<script src="calendar.js"></script>
+</body>
+</html>

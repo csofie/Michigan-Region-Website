@@ -1,0 +1,102 @@
+<!-- Home Page -->
+<!doctype html>
+<html lang="en">
+<head>
+
+    <title>Michigan Region BBYO</title>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The Home of Michigan Region BBYO.">
+    <!-- Hides website from search engines -->
+    <meta name="robots" content="nofollow, noindex">
+    
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="./assets/favicon-16x16.png">
+    <link rel="apple-touch-icon" type="image/png" sizes="180x180" href="apple-touch-icon.png">
+
+    <!-- Preload all icons-->
+    <link rel="preload" as="image" href="./assets/icon.svg">
+    <link rel="preload" as="image" href="./assets/social-media/instagram.svg">
+    <link rel="preload" as="image" href="./assets/social-media/facebook.svg">
+    <link rel="preload" as="image" href="./assets/social-media/tiktok.svg">
+
+</head>
+<body>
+    <header>
+        <div id="container-nav">
+            <a href="main.html" aria-label="Michigan Region BBYO Home"><img src="./assets/icon.svg" alt="Michigan Region BBYO" class="brand-logo"></a>
+            <nav>
+                <a href="events.html">Events</a>
+                <a href="lead.html">Lead</a>
+                <a href="resources.html">Resources</a>
+                <a href="summer.html">Summer</a>
+                <a href="shuk.html">Shuk</a>
+                <a href="about.html">About</a>
+            </nav>
+            <div id="social-media">
+                <a href="https://bbyo.org/become-a-member" target="_blank" id="join-btn">Join</a>
+                <a href="https://www.instagram.com/bbyomichiganregion/" target="_blank" aria-label="Instagram"><img src="./assets/social-media/instagram.svg" alt="Michigan Region Instagram" class="socials"></a>
+                <a href="https://www.facebook.com/BBYOMichiganRegion/" target="_blank" aria-label="Facebook"><img src="./assets/social-media/facebook.svg" alt="Michigan Region Facebook" class="socials"></a>
+                <a href="https://www.tiktok.com/@bbyomichigan" target="_blank" aria-label="TikTok"><img src="./assets/social-media/tiktok.svg" alt="Michigan Region TikTok" class="socials"></a>
+            </div>
+        </div>
+    </header>
+
+    <main id="page">
+        <h1 class="page-subtitle">Michigan Region BBYO</h1>
+        <p class="page-description">Home of Jewish Teens in Metro Detroit, Lansing, and Windsor, Canada.</p>
+
+        <section id="carousel-row">
+            <section class="carousel" aria-label="Photos from Michigan Region">
+                <div class="slides">
+                    <img src="./assets/home-carousel/home_photo1.jpg" class="slide active">
+                    <img src="./assets/home-carousel/home_photo2.jpg" class="slide">
+                    <img src="./assets/home-carousel/home_photo3.jpg" class="slide">
+                </div>
+
+                <div class="dots" aria-label="Photo carousel navigation">
+                    <button class="dot active" type="button" aria-label="Go to slide 1"></button>
+                    <button class="dot" type="button" aria-label="Go to slide 2"></button>
+                    <button class="dot" type="button" aria-label="Go to slide 3"></button>
+                </div>
+            </section>
+
+            <section class="quote-carousel" aria-label="Quotes from Michigan Region">
+                <div class="quote-slides">
+
+                    <article class="quote-slide active">
+                        <p class="quote-text">"'Never think what you do doesn't matter.' This is one of many things my friends in BBYO have taught me. Through BBYO, I've learned to prioritize my hobbies, friends, and what makes me happy rather than what I'd want to make me happy."</p>
+                        <p class="quote-meta">— Molly Frankel, '26</p>
+                    </article>
+
+                    <article class="quote-slide">
+                        <p class="quote-text">"I've made my best memories here."</p>
+                        <p class="quote-meta">— Aidan Horowitz, '27</p>
+                    </article>
+
+                    <article class="quote-slide">
+                        <p class="quote-text">"I couldn't have found a more loving community to support me throughout the whirlwinds of highschool."</p>
+                        <p class="quote-meta">— Levi Citron, '26</p>
+                    </article>
+
+                    <article class="quote-slide">
+                        <p class="quote-text">"The spirit that our region brings to conventions and to one another is just simply unforgettable."</p>
+                        <p class="quote-meta">— Sofie Avital Chernyak, '26</p>
+                    </article>
+
+                </div>
+
+                <div class="quote-dots" aria-label="Quote carousel navigation">
+                    <button class="quote-dot active" type="button" aria-label="Go to slide 1"></button>
+                    <button class="quote-dot" type="button" aria-label="Go to slide 2"></button>
+                    <button class="quote-dot" type="button" aria-label="Go to slide 3"></button>
+                    <button class="quote-dot" type="button" aria-label="Go to slide 4"></button>
+                </div>
+            </section>
+        </section>
+    </main>
+<script src="script.js"></script>
+</body>
+</html>

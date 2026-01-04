@@ -1,0 +1,94 @@
+<!-- Lead Page -->
+<!doctype html>
+<html lang="en">
+<head>
+    <title>Michigan Region BBYO — Lead</title>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Opportunities to get involved with leadership in Michigan Region.">
+    <!-- Hides website from search engines -->
+    <meta name="robots" content="nofollow, noindex">
+
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="./assets/favicon-16x16.png">
+    <link rel="apple-touch-icon" type="image/png" sizes="180x180" href="apple-touch-icon.png">
+
+    <!-- Preload all icons-->
+    <link rel="preload" as="image" href="./assets/icon.svg">
+    <link rel="preload" as="image" href="./assets/social-media/instagram.svg">
+    <link rel="preload" as="image" href="./assets/social-media/facebook.svg">
+    <link rel="preload" as="image" href="./assets/social-media/tiktok.svg">
+
+    <!-- Font stuff -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div id="container-nav">
+            <a href="main.html" aria-label="Michigan Region BBYO Home"><img src="./assets/icon.svg" alt="Michigan Region BBYO" class="brand-logo"></a>
+            <nav>
+                <a href="events.html">Events</a>
+                <a href="lead.html" class="active">Lead</a>
+                <a href="resources.html">Resources</a>
+                <a href="summer.html">Summer</a>
+                <a href="shuk.html">Shuk</a>
+                <a href="about.html">About</a>
+            </nav>
+            <div id="social-media">
+                <a href="https://bbyo.org/become-a-member" target="_blank" id="join-btn">Join</a>
+                <a href="https://www.instagram.com/bbyomichiganregion/" target="_blank" aria-label="Instagram"><img src="./assets/social-media/instagram.svg" alt="Michigan Region Instagram" class="socials"></a>
+                <a href="https://www.facebook.com/BBYOMichiganRegion/" target="_blank" aria-label="Facebook"><img src="./assets/social-media/facebook.svg" alt="Michigan Region Facebook" class="socials"></a>
+                <a href="https://www.tiktok.com/@bbyomichigan" target="_blank" aria-label="TikTok"><img src="./assets/social-media/tiktok.svg" alt="Michigan Region TikTok" class="socials"></a>
+            </div>
+        </div>
+    </header>
+
+    <main id="page">
+        <h1 class="page-subtitle">Become a Leader</h1>
+        <p class="page-description">Discover ways to take on leadership roles and turn your ideas into action!</p>
+        
+        <section class="leadership-cards">
+            <article class="leadership-card" id="steering">
+                <h2>Steering Committees</h2>
+                <p>Bring your programming ideas to regional conventions.</p>
+            </article>
+        
+            <article class="leadership-card" id="rln">
+                <h2>RLN</h2>
+                <p>Join a Regional Leadership Network committee!</p>
+            </article>
+            
+            <article class="leadership-card" id="chapter">
+                <h2>Chapter Elections</h2>
+                <p>Lead and help your chapter flourish.</p>
+            </article>
+            
+            <article class="leadership-card" id="regional">
+                <h2>Regional Elections</h2>
+                <p>Serve on the Regional Board and lead Michigan Region.</p>
+            </article>
+        </section>
+
+        <!-- expanded card -->
+        <div id="expanded-card-overlay" class="expanded-card-overlay">
+            <div class="expanded-card-content">
+                <div class="expanded-card-scroll-bar">
+                    <button class="expanded-card-close" aria-label="Close expanded card">X</button>
+                    <div id="expanded-card-body">
+                        <!-- linking this w/ javascript -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+<script src="makeLinkCards.js"></script>
+<script src="cardExpander.js"></script>
+<script>
+    createCards('.leadership-card', 'expanded-card-overlay', 'expanded-card-body', '.expanded-card-close', 'leadership');
+</script>
+</body>
+</html>
